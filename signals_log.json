@@ -1,44 +1,5 @@
 [
  {
-  "at": "2026-11-23 04:35 UTC",
-  "candle_ts": 1795408200000,
-  "exchange": "binance",
-  "id": "binance|BNB/USDT|ema_cross_soon|1795408200000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "BNB/USDT",
-  "price": 556.48,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-SELL",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-11-23 04:45 UTC",
-  "candle_ts": 1795408800000,
-  "exchange": "binance",
-  "id": "binance|BTC/USDT|ema_cross_soon|1795408800000",
-  "move_pct": null,
-  "outcome": "miss",
-  "pair": "BTC/USDT",
-  "price": 61156.01,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-SELL",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-11-23 04:55 UTC",
-  "candle_ts": 1795409400000,
-  "exchange": "binance",
-  "id": "binance|BNB/USDT|ema_cross_rsi|1795409400000",
-  "move_pct": 0.149,
-  "outcome": "miss",
-  "pair": "BNB/USDT",
-  "price": 557.69,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK SELL",
-  "timeframe": "5m"
- },
- {
   "at": "2026-11-23 06:15 UTC",
   "candle_ts": 1795414200000,
   "exchange": "binance",
@@ -7797,6 +7758,45 @@
   "price": 0.4985,
   "rule": "ema_cross_rsi",
   "side": "BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-11-29 17:20 UTC",
+  "candle_ts": 1795972500000,
+  "exchange": "binance",
+  "id": "binance|ETH/USDT|ema_cross_soon|1795972500000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ETH/USDT",
+  "price": 1654.78,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-11-29 17:20 UTC",
+  "candle_ts": 1795972500000,
+  "exchange": "binance",
+  "id": "binance|SOL/USDT|ema_cross_soon|1795972500000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "SOL/USDT",
+  "price": 71.95,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-11-29 17:20 UTC",
+  "candle_ts": 1795972500000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_soon|1795972500000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.4968,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-SELL",
   "timeframe": "5m"
  }
 ]
