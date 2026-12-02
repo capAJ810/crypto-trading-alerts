@@ -1,44 +1,5 @@
 [
  {
-  "at": "2026-11-25 23:16 UTC",
-  "candle_ts": 1795648500000,
-  "exchange": "binance",
-  "id": "binance|BTC/USDT|ema_cross_intrabar|1795648500000",
-  "move_pct": 2.205,
-  "outcome": "hit",
-  "pair": "BTC/USDT",
-  "price": 60292.86,
-  "rule": "ema_cross_intrabar",
-  "side": "INTRABAR BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-11-25 23:20 UTC",
-  "candle_ts": 1795648500000,
-  "exchange": "binance",
-  "id": "binance|BTC/USDT|ema_cross_rsi|1795648500000",
-  "move_pct": 2.223,
-  "outcome": "hit",
-  "pair": "BTC/USDT",
-  "price": 60282.37,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-11-25 23:30 UTC",
-  "candle_ts": 1795649100000,
-  "exchange": "binance",
-  "id": "binance|ASTER/USDT|ema_cross_soon|1795649100000",
-  "move_pct": null,
-  "outcome": "miss",
-  "pair": "ASTER/USDT",
-  "price": 0.491,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-SELL",
-  "timeframe": "5m"
- },
- {
   "at": "2026-11-25 23:40 UTC",
   "candle_ts": 1795649700000,
   "exchange": "binance",
@@ -7797,6 +7758,45 @@
   "price": 0.482,
   "rule": "ema_cross_soon",
   "side": "NEAR-BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-02 02:18 UTC",
+  "candle_ts": 1796177700000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_intrabar|1796177700000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.4824,
+  "rule": "ema_cross_intrabar",
+  "side": "INTRABAR BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-02 02:20 UTC",
+  "candle_ts": 1796177700000,
+  "exchange": "binance",
+  "id": "binance|BTC/USDT|ema_cross_soon|1796177700000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "BTC/USDT",
+  "price": 59750.01,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-02 02:20 UTC",
+  "candle_ts": 1796177700000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_rsi|1796177700000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.4825,
+  "rule": "ema_cross_rsi",
+  "side": "WEAK BUY",
   "timeframe": "5m"
  }
 ]
