@@ -1,18 +1,5 @@
 [
  {
-  "at": "2026-11-26 02:10 UTC",
-  "candle_ts": 1795658700000,
-  "exchange": "kucoin",
-  "id": "kucoin|HYPE/USDT|ema_cross_rsi|1795658700000",
-  "move_pct": 0.448,
-  "outcome": "hit",
-  "pair": "HYPE/USDT",
-  "price": 61.764,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK SELL",
-  "timeframe": "5m"
- },
- {
   "at": "2026-11-26 02:15 UTC",
   "candle_ts": 1795659000000,
   "exchange": "kucoin",
@@ -7797,6 +7784,19 @@
   "price": 72.58,
   "rule": "ema_cross_soon",
   "side": "NEAR-SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-02 16:00 UTC",
+  "candle_ts": 1796226900000,
+  "exchange": "binance",
+  "id": "binance|BTC/USDT|ema_cross_soon|1796226900000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "BTC/USDT",
+  "price": 59707.26,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-BUY",
   "timeframe": "5m"
  }
 ]
