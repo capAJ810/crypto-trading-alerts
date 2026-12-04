@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-11-27 17:05 UTC",
-  "candle_ts": 1795798800000,
-  "exchange": "kucoin",
-  "id": "kucoin|HYPE/USDT|ema_cross_soon|1795798800000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "HYPE/USDT",
-  "price": 64.399,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-SELL",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-11-27 17:08 UTC",
-  "candle_ts": 1795799100000,
-  "exchange": "kucoin",
-  "id": "kucoin|HYPE/USDT|ema_cross_intrabar|1795799100000",
-  "move_pct": 2.463,
-  "outcome": "hit",
-  "pair": "HYPE/USDT",
-  "price": 64.394,
-  "rule": "ema_cross_intrabar",
-  "side": "INTRABAR SELL",
-  "timeframe": "5m"
- },
- {
   "at": "2026-11-27 17:10 UTC",
   "candle_ts": 1795799100000,
   "exchange": "binance",
@@ -7797,6 +7771,32 @@
   "price": 0.3988,
   "rule": "ema_cross_rsi",
   "side": "WEAK SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-04 19:05 UTC",
+  "candle_ts": 1796410800000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_rsi|1796410800000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.4007,
+  "rule": "ema_cross_rsi",
+  "side": "WEAK BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-04 19:05 UTC",
+  "candle_ts": 1796410800000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_soon|1796410800000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.4007,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-SELL",
   "timeframe": "5m"
  }
 ]
