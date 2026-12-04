@@ -63,12 +63,17 @@
   "binance|SOL/USDT|ema_cross_intrabar": {
     "at": "intrabar",
     "last_candle": 1796150100000,
+    "pending": {
+      "candle": 1796366100000,
+      "seen": 1,
+      "side": "INTRABAR BUY"
+    },
     "side": "INTRABAR BUY"
   },
   "binance|SOL/USDT|ema_cross_rsi": {
-    "at": "2026-12-04 03:50 UTC",
-    "last_candle": 1796356200000,
-    "side": "WEAK SELL"
+    "at": "2026-12-04 06:35 UTC",
+    "last_candle": 1796366100000,
+    "side": "BUY"
   },
   "binance|SOL/USDT|ema_cross_soon": {
     "at": "2026-12-04 03:45 UTC",
@@ -85,7 +90,8 @@
     "side": "WEAK SELL"
   },
   "kucoin|HYPE/USDT|ema_cross_soon": {
-    "at": "2026-12-03 23:45 UTC",
-    "last_candle": 1796341500000
+    "at": "2026-12-04 06:35 UTC",
+    "last_candle": 1796366100000,
+    "side": "NEAR-BUY"
   }
 }
