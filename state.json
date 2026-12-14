@@ -2,17 +2,21 @@
   "binance|ASTER/USDT|ema_cross_intrabar": {
     "at": "intrabar",
     "last_candle": 1797214800000,
+    "pending": {
+      "candle": 1797247800000,
+      "seen": 1,
+      "side": "INTRABAR SELL"
+    },
     "side": "INTRABAR BUY"
   },
   "binance|ASTER/USDT|ema_cross_rsi": {
-    "at": "2026-12-14 11:05 UTC",
-    "last_candle": 1797246300000,
-    "side": "WEAK BUY"
+    "at": "2026-12-14 11:30 UTC",
+    "last_candle": 1797247800000,
+    "side": "WEAK SELL"
   },
   "binance|ASTER/USDT|ema_cross_soon": {
     "at": "2026-12-14 11:20 UTC",
-    "last_candle": 1797247200000,
-    "side": "NEAR-SELL"
+    "last_candle": 1797247200000
   },
   "binance|BNB/USDT|ema_cross_intrabar": {
     "at": "intrabar",
@@ -40,8 +44,7 @@
   },
   "binance|BTC/USDT|ema_cross_soon": {
     "at": "2026-12-14 11:20 UTC",
-    "last_candle": 1797247200000,
-    "side": "NEAR-BUY"
+    "last_candle": 1797247200000
   },
   "binance|ETH/USDT|ema_cross_intrabar": {
     "at": "intrabar",
