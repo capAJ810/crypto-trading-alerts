@@ -1,44 +1,5 @@
 [
  {
-  "at": "2026-12-08 12:45 UTC",
-  "candle_ts": 1796733600000,
-  "exchange": "binance",
-  "id": "binance|ETH/USDT|ema_cross_soon|1796733600000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "ETH/USDT",
-  "price": 1454.96,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-SELL",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-08 12:45 UTC",
-  "candle_ts": 1796733600000,
-  "exchange": "binance",
-  "id": "binance|SOL/USDT|ema_cross_soon|1796733600000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "SOL/USDT",
-  "price": 60.14,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-SELL",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-08 12:45 UTC",
-  "candle_ts": 1796733600000,
-  "exchange": "binance",
-  "id": "binance|ASTER/USDT|ema_cross_soon|1796733600000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "ASTER/USDT",
-  "price": 0.3887,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-BUY",
-  "timeframe": "5m"
- },
- {
   "at": "2026-12-08 12:50 UTC",
   "candle_ts": 1796733900000,
   "exchange": "binance",
@@ -7797,6 +7758,45 @@
   "price": 55.16,
   "rule": "ema_cross_soon",
   "side": "NEAR-BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-16 05:05 UTC",
+  "candle_ts": 1797397200000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_soon|1797397200000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.3936,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-16 05:08 UTC",
+  "candle_ts": 1797397500000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_intrabar|1797397500000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.3952,
+  "rule": "ema_cross_intrabar",
+  "side": "INTRABAR BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-16 05:10 UTC",
+  "candle_ts": 1797397500000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_rsi|1797397500000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.3952,
+  "rule": "ema_cross_rsi",
+  "side": "BUY",
   "timeframe": "5m"
  }
 ]
