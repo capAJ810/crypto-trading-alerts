@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-12-14 14:34 UTC",
-  "candle_ts": 1797258600000,
-  "exchange": "binance",
-  "id": "binance|ASTER/USDT|ema_cross_intrabar|1797258600000",
-  "move_pct": 0.307,
-  "outcome": "hit",
-  "pair": "ASTER/USDT",
-  "price": 0.3904,
-  "rule": "ema_cross_intrabar",
-  "side": "INTRABAR SELL",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-14 14:35 UTC",
-  "candle_ts": 1797258600000,
-  "exchange": "binance",
-  "id": "binance|ASTER/USDT|ema_cross_rsi|1797258600000",
-  "move_pct": 0.384,
-  "outcome": "hit",
-  "pair": "ASTER/USDT",
-  "price": 0.3907,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK SELL",
-  "timeframe": "5m"
- },
- {
   "at": "2026-12-14 14:40 UTC",
   "candle_ts": 1797258900000,
   "exchange": "binance",
@@ -7674,8 +7648,8 @@
   "candle_ts": 1797859500000,
   "exchange": "kucoin",
   "id": "kucoin|HYPE/USDT|ema_cross_intrabar|1797859500000",
-  "move_pct": null,
-  "outcome": null,
+  "move_pct": 0.417,
+  "outcome": "hit",
   "pair": "HYPE/USDT",
   "price": 65.893,
   "rule": "ema_cross_intrabar",
@@ -7687,8 +7661,8 @@
   "candle_ts": 1797859500000,
   "exchange": "kucoin",
   "id": "kucoin|HYPE/USDT|ema_cross_rsi|1797859500000",
-  "move_pct": null,
-  "outcome": null,
+  "move_pct": 0.31,
+  "outcome": "hit",
   "pair": "HYPE/USDT",
   "price": 65.822,
   "rule": "ema_cross_rsi",
@@ -7797,6 +7771,32 @@
   "price": 66.217,
   "rule": "ema_cross_soon",
   "side": "NEAR-BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-21 14:30 UTC",
+  "candle_ts": 1797863100000,
+  "exchange": "binance",
+  "id": "binance|BTC/USDT|ema_cross_rsi|1797863100000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "BTC/USDT",
+  "price": 45022.54,
+  "rule": "ema_cross_rsi",
+  "side": "WEAK SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-21 14:30 UTC",
+  "candle_ts": 1797863100000,
+  "exchange": "kucoin",
+  "id": "kucoin|HYPE/USDT|ema_cross_rsi|1797863100000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "HYPE/USDT",
+  "price": 66.16,
+  "rule": "ema_cross_rsi",
+  "side": "WEAK BUY",
   "timeframe": "5m"
  }
 ]
