@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-12-14 19:10 UTC",
-  "candle_ts": 1797275100000,
-  "exchange": "binance",
-  "id": "binance|BTC/USDT|ema_cross_soon|1797275100000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "BTC/USDT",
-  "price": 46708.66,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-14 19:10 UTC",
-  "candle_ts": 1797275100000,
-  "exchange": "binance",
-  "id": "binance|SOL/USDT|ema_cross_soon|1797275100000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "SOL/USDT",
-  "price": 57.0,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-SELL",
-  "timeframe": "5m"
- },
- {
   "at": "2026-12-14 19:20 UTC",
   "candle_ts": 1797275700000,
   "exchange": "binance",
@@ -7797,6 +7771,32 @@
   "price": 1479.52,
   "rule": "ema_cross_rsi",
   "side": "WEAK SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-21 18:15 UTC",
+  "candle_ts": 1797876600000,
+  "exchange": "binance",
+  "id": "binance|ETH/USDT|ema_cross_soon|1797876600000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ETH/USDT",
+  "price": 1481.09,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-21 18:15 UTC",
+  "candle_ts": 1797876600000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_soon|1797876600000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.3859,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-BUY",
   "timeframe": "5m"
  }
 ]
