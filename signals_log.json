@@ -1,32 +1,6 @@
 [
  {
   "at": "2026-12-18 04:25 UTC",
-  "candle_ts": 1797567600000,
-  "exchange": "binance",
-  "id": "binance|BNB/USDT|ema_cross_soon|1797567600000",
-  "move_pct": null,
-  "outcome": "miss",
-  "pair": "BNB/USDT",
-  "price": 434.1,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-18 04:25 UTC",
-  "candle_ts": 1797567600000,
-  "exchange": "binance",
-  "id": "binance|ASTER/USDT|ema_cross_soon|1797567600000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "ASTER/USDT",
-  "price": 0.3972,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-18 04:25 UTC",
   "candle_ts": 1797567900000,
   "exchange": "binance",
   "id": "binance|ASTER/USDT|ema_cross_intrabar|1797567900000",
@@ -7649,7 +7623,7 @@
   "exchange": "binance",
   "id": "binance|BTC/USDT|ema_cross_soon|1798173300000",
   "move_pct": null,
-  "outcome": null,
+  "outcome": "hit",
   "pair": "BTC/USDT",
   "price": 49321.2,
   "rule": "ema_cross_soon",
@@ -7662,7 +7636,7 @@
   "exchange": "binance",
   "id": "binance|ASTER/USDT|ema_cross_soon|1798173300000",
   "move_pct": null,
-  "outcome": null,
+  "outcome": "miss",
   "pair": "ASTER/USDT",
   "price": 0.4035,
   "rule": "ema_cross_soon",
@@ -7797,6 +7771,32 @@
   "price": 61.46,
   "rule": "ema_cross_soon",
   "side": "NEAR-SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-25 05:40 UTC",
+  "candle_ts": 1798176900000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_soon|1798176900000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.4038,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-25 05:40 UTC",
+  "candle_ts": 1798176900000,
+  "exchange": "kucoin",
+  "id": "kucoin|HYPE/USDT|ema_cross_soon|1798176900000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "HYPE/USDT",
+  "price": 70.32,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-BUY",
   "timeframe": "5m"
  }
 ]
