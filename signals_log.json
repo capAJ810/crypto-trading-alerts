@@ -1,44 +1,5 @@
 [
  {
-  "at": "2026-12-18 20:30 UTC",
-  "candle_ts": 1797625500000,
-  "exchange": "binance",
-  "id": "binance|ETH/USDT|ema_cross_soon|1797625500000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "ETH/USDT",
-  "price": 1499.99,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-18 20:35 UTC",
-  "candle_ts": 1797625800000,
-  "exchange": "binance",
-  "id": "binance|ETH/USDT|ema_cross_rsi|1797625800000",
-  "move_pct": 0.049,
-  "outcome": "miss",
-  "pair": "ETH/USDT",
-  "price": 1500.81,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-18 20:40 UTC",
-  "candle_ts": 1797626100000,
-  "exchange": "binance",
-  "id": "binance|ETH/USDT|ema_cross_rsi|1797626100000",
-  "move_pct": 0.522,
-  "outcome": "hit",
-  "pair": "ETH/USDT",
-  "price": 1498.14,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK SELL",
-  "timeframe": "5m"
- },
- {
   "at": "2026-12-18 20:40 UTC",
   "candle_ts": 1797626100000,
   "exchange": "binance",
@@ -7797,6 +7758,45 @@
   "price": 69.402,
   "rule": "ema_cross_rsi",
   "side": "BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-25 18:25 UTC",
+  "candle_ts": 1798222800000,
+  "exchange": "binance",
+  "id": "binance|BTC/USDT|ema_cross_rsi|1798222800000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "BTC/USDT",
+  "price": 49512.01,
+  "rule": "ema_cross_rsi",
+  "side": "WEAK BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-25 18:25 UTC",
+  "candle_ts": 1798222800000,
+  "exchange": "binance",
+  "id": "binance|ETH/USDT|ema_cross_rsi|1798222800000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ETH/USDT",
+  "price": 1576.71,
+  "rule": "ema_cross_rsi",
+  "side": "WEAK BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2026-12-25 18:25 UTC",
+  "candle_ts": 1798222800000,
+  "exchange": "binance",
+  "id": "binance|BNB/USDT|ema_cross_rsi|1798222800000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "BNB/USDT",
+  "price": 466.4,
+  "rule": "ema_cross_rsi",
+  "side": "WEAK BUY",
   "timeframe": "5m"
  }
 ]
