@@ -10,8 +10,9 @@
     "side": "BUY"
   },
   "binance|ASTER/USDT|ema_cross_soon": {
-    "at": "2026-12-29 01:35 UTC",
-    "last_candle": 1798508100000
+    "at": "2026-12-29 02:05 UTC",
+    "last_candle": 1798509900000,
+    "side": "NEAR-SELL"
   },
   "binance|BNB/USDT|ema_cross_intrabar": {
     "at": "intrabar",
@@ -30,17 +31,21 @@
   "binance|BTC/USDT|ema_cross_intrabar": {
     "at": "intrabar",
     "last_candle": 1798403100000,
+    "pending": {
+      "candle": 1798509900000,
+      "seen": 1,
+      "side": "INTRABAR SELL"
+    },
     "side": "INTRABAR BUY"
   },
   "binance|BTC/USDT|ema_cross_rsi": {
-    "at": "2026-12-28 19:50 UTC",
-    "last_candle": 1798487400000,
-    "side": "WEAK BUY"
+    "at": "2026-12-29 02:05 UTC",
+    "last_candle": 1798509900000,
+    "side": "WEAK SELL"
   },
   "binance|BTC/USDT|ema_cross_soon": {
     "at": "2026-12-29 01:55 UTC",
-    "last_candle": 1798509300000,
-    "side": "NEAR-SELL"
+    "last_candle": 1798509300000
   },
   "binance|ETH/USDT|ema_cross_intrabar": {
     "at": "intrabar",
@@ -48,14 +53,13 @@
     "side": "INTRABAR BUY"
   },
   "binance|ETH/USDT|ema_cross_rsi": {
-    "at": "2026-12-28 15:20 UTC",
-    "last_candle": 1798471200000,
-    "side": "WEAK BUY"
+    "at": "2026-12-29 02:05 UTC",
+    "last_candle": 1798509900000,
+    "side": "WEAK SELL"
   },
   "binance|ETH/USDT|ema_cross_soon": {
     "at": "2026-12-29 02:00 UTC",
-    "last_candle": 1798509600000,
-    "side": "NEAR-SELL"
+    "last_candle": 1798509600000
   },
   "binance|SOL/USDT|ema_cross_intrabar": {
     "at": "intrabar",
@@ -78,8 +82,8 @@
     "side": "INTRABAR SELL"
   },
   "kucoin|HYPE/USDT|ema_cross_rsi": {
-    "at": "2026-12-28 21:50 UTC",
-    "last_candle": 1798494600000,
+    "at": "2026-12-29 02:05 UTC",
+    "last_candle": 1798509900000,
     "side": "WEAK SELL"
   },
   "kucoin|HYPE/USDT|ema_cross_soon": {
