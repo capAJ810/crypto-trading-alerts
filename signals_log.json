@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-12-25 16:35 UTC",
-  "candle_ts": 1798216200000,
-  "exchange": "kucoin",
-  "id": "kucoin|HYPE/USDT|ema_cross_rsi|1798216200000",
-  "move_pct": -0.069,
-  "outcome": "miss",
-  "pair": "HYPE/USDT",
-  "price": 69.1,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-25 16:40 UTC",
-  "candle_ts": 1798216500000,
-  "exchange": "kucoin",
-  "id": "kucoin|HYPE/USDT|ema_cross_rsi|1798216500000",
-  "move_pct": -0.022,
-  "outcome": "miss",
-  "pair": "HYPE/USDT",
-  "price": 68.812,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK SELL",
-  "timeframe": "5m"
- },
- {
   "at": "2026-12-25 16:40 UTC",
   "candle_ts": 1798216500000,
   "exchange": "kucoin",
@@ -7662,7 +7636,7 @@
   "exchange": "binance",
   "id": "binance|ETH/USDT|ema_cross_soon|1798860300000",
   "move_pct": null,
-  "outcome": null,
+  "outcome": "miss",
   "pair": "ETH/USDT",
   "price": 1546.93,
   "rule": "ema_cross_soon",
@@ -7797,6 +7771,32 @@
   "price": 447.9,
   "rule": "ema_cross_rsi",
   "side": "WEAK SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2027-01-02 04:30 UTC",
+  "candle_ts": 1798863900000,
+  "exchange": "binance",
+  "id": "binance|BNB/USDT|ema_cross_soon|1798863900000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "BNB/USDT",
+  "price": 448.7,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-BUY",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2027-01-02 04:30 UTC",
+  "candle_ts": 1798863900000,
+  "exchange": "kucoin",
+  "id": "kucoin|HYPE/USDT|ema_cross_soon|1798863900000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "HYPE/USDT",
+  "price": 68.634,
+  "rule": "ema_cross_soon",
+  "side": "NEAR-BUY",
   "timeframe": "5m"
  }
 ]
