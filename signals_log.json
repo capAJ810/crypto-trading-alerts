@@ -1,44 +1,5 @@
 [
  {
-  "at": "2026-12-25 21:25 UTC",
-  "candle_ts": 1798233600000,
-  "exchange": "binance",
-  "id": "binance|ETH/USDT|ema_cross_rsi|1798233600000",
-  "move_pct": 1.752,
-  "outcome": "hit",
-  "pair": "ETH/USDT",
-  "price": 1577.26,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-25 21:25 UTC",
-  "candle_ts": 1798233600000,
-  "exchange": "binance",
-  "id": "binance|BNB/USDT|ema_cross_rsi|1798233600000",
-  "move_pct": 1.139,
-  "outcome": "hit",
-  "pair": "BNB/USDT",
-  "price": 465.2,
-  "rule": "ema_cross_rsi",
-  "side": "WEAK BUY",
-  "timeframe": "5m"
- },
- {
-  "at": "2026-12-25 23:30 UTC",
-  "candle_ts": 1798241100000,
-  "exchange": "binance",
-  "id": "binance|SOL/USDT|ema_cross_soon|1798241100000",
-  "move_pct": null,
-  "outcome": "hit",
-  "pair": "SOL/USDT",
-  "price": 61.35,
-  "rule": "ema_cross_soon",
-  "side": "NEAR-SELL",
-  "timeframe": "5m"
- },
- {
   "at": "2026-12-25 23:30 UTC",
   "candle_ts": 1798241100000,
   "exchange": "binance",
@@ -7797,6 +7758,45 @@
   "price": 0.3842,
   "rule": "ema_cross_soon",
   "side": "NEAR-SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2027-01-02 15:25 UTC",
+  "candle_ts": 1798903200000,
+  "exchange": "kucoin",
+  "id": "kucoin|HYPE/USDT|ema_cross_rsi|1798903200000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "HYPE/USDT",
+  "price": 67.367,
+  "rule": "ema_cross_rsi",
+  "side": "WEAK SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2027-01-02 15:26 UTC",
+  "candle_ts": 1798903500000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_intrabar|1798903500000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.3827,
+  "rule": "ema_cross_intrabar",
+  "side": "INTRABAR SELL",
+  "timeframe": "5m"
+ },
+ {
+  "at": "2027-01-02 15:30 UTC",
+  "candle_ts": 1798903500000,
+  "exchange": "binance",
+  "id": "binance|ASTER/USDT|ema_cross_rsi|1798903500000",
+  "move_pct": null,
+  "outcome": null,
+  "pair": "ASTER/USDT",
+  "price": 0.3824,
+  "rule": "ema_cross_rsi",
+  "side": "SELL",
   "timeframe": "5m"
  }
 ]
